@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-fixed-dim": "#b1cad7",
+              "on-surface-variant": "#c3c6d4",
+              "tertiary": "#b6c4ff",
+              "tertiary-container": "#003ebe",
+              "surface": "#0b1326",
+              "surface-container-high": "#222a3d",
+              "tertiary-fixed-dim": "#b6c4ff",
+              "on-secondary-container": "#a0b9c5",
+              "on-background": "#dae2fd",
+              "error-container": "#93000a",
+              "on-surface": "#dae2fd",
+              "inverse-surface": "#dae2fd",
+              "error": "#ffb4ab",
+              "on-primary-fixed-variant": "#004f58",
+              "on-secondary-fixed": "#051e28",
+              "primary-container": "#00545e",
+              "on-error-container": "#ffdad6",
+              "surface-container-low": "#131b2e",
+              "inverse-primary": "#006875",
+              "secondary": "#b1cad7",
+              "surface-container-lowest": "#060e20",
+              "surface-variant": "#2d3449",
+              "surface-bright": "#31394d",
+              "background": "#0b1326",
+              "on-tertiary-container": "#a8b9ff",
+              "primary-fixed": "#9cf0ff",
+              "on-error": "#690005",
+              "on-secondary-fixed-variant": "#334a55",
+              "on-secondary": "#1c333e",
+              "inverse-on-surface": "#283044",
+              "on-tertiary": "#002780",
+              "primary-fixed-dim": "#00_daf3",
+              "on-tertiary-fixed": "#001550",
+              "primary": "#00daf3",
+              "outline": "#8d909d",
+              "secondary-fixed": "#cde6f4",
+              "surface-tint": "#00daf3",
+              "on-primary": "#00363d",
+              "on-primary-fixed": "#001f24",
+              "outline-variant": "#434652",
+              "surface-container-highest": "#2d3449",
+              "secondary-container": "#334a55",
+              "on-primary-container": "#00cfe7",
+              "tertiary-fixed": "#dce1ff",
+              "on-tertiary-fixed-variant": "#003ab3",
+              "surface-container": "#171f33",
+              "surface-dim": "#0b1326"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; }
+        .glass-card {
+            background: rgba(45, 52, 73, 0.6);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary/30">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#0b1326]/80 backdrop-blur-md transition-colors duration-300">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<span class="text-xl font-bold tracking-tighter text-[#dae2fd]">NGOUALA U.J.D.</span>
+<div class="hidden md:flex items-center space-x-8 font-headline font-medium tracking-tight">
+<a class="text-[#dae2fd] hover:text-[#00daf3] transition-colors" href="index.html">Accueil</a>
+<a class="text-[#dae2fd] hover:text-[#00daf3] transition-colors" href="Apropos.html">À propos</a>
+<a class="text-[#00daf3] border-b-2 border-[#00daf3] pb-1" href="competences.html">Compétences</a>
+<a class="text-[#dae2fd] hover:text-[#00daf3] transition-colors" href="projet_contact.html">Projets</a>
+
+</div>
+<!-- CV -->
+<a href="CV/cv.pdf" download class="hidden md:inline-block bg-primary text-on-primary px-6 py-2 rounded-md font-medium hover:shadow-[0_0_15px_rgba(0,218,243,0.4)] transition-all">
+CV
+</a>
+<!-- Hamburger -->
+<button id="menu-btn" class="md:hidden relative w-8 h-8 flex flex-col justify-center items-center">
+<span class="line block w-6 h-0.5 bg-white mb-1 transition-all"></span>
+<span class="line block w-6 h-0.5 bg-white mb-1 transition-all"></span>
+<span class="line block w-6 h-0.5 bg-white transition-all"></span>
+</button>
+</div>
+</nav>
+<div class="fixed inset-0 z-[60] bg-surface/95 backdrop-blur-xl hidden md:hidden flex-col p-8 transition-all duration-300 transform translate-x-full" id="mobile-menu-overlay">
+<div class="flex justify-end mb-8">
+<button class="text-on-surface hover:text-primary transition-colors" id="close-menu-button">
+<span class="material-symbols-outlined text-3xl">close</span>
+</button>
+</div>
+<div class="flex flex-col gap-6 items-center text-center">
+<a class="font-headline text-2xl font-medium text-primary" href="index.html">Accueil</a>
+<a class="font-headline text-2xl font-medium text-on-surface hover:text-primary transition-colors" href="Apropos.html">À propos</a>
+<a class="font-headline text-2xl font-medium text-on-surface hover:text-primary transition-colors" href="competences.html">Compétences</a>
+<a class="font-headline text-2xl font-medium text-on-surface hover:text-primary transition-colors" href="projet_contact.html">Projets</a>
+
+<a href="CV/cv.pdf" download 
+class="bg-primary text-on-primary px-6 py-3 rounded-md font-medium hover:shadow-[0_0_15px_rgba(0,218,243,0.4)] transition-all w-full text-center">
+Télécharger CV
+</a>
+</div>
+</div>
+<main class="pt-32 pb-20 px-8 max-w-7xl mx-auto">
+<!-- Hero Section -->
+<header class="mb-20">
+<p class="text-primary font-headline tracking-[0.2em] uppercase text-sm mb-4">Expertise Technique</p>
+<h1 class="text-5xl md:text-7xl font-headline font-medium text-on-surface max-w-4xl leading-tight">
+                L'architecture des données <br/><span class="text-outline">au service de l'innovation.</span>
+</h1>
+</header>
+<!-- Bento Grid Skills -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-32">
+<!-- Langages -->
+<div class="md:col-span-8 bg-surface-container-low p-8 relative overflow-hidden group">
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-2xl font-headline font-medium">Langages de Programmation</h2>
+<span class="material-symbols-outlined text-primary">code</span>
+</div>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-label uppercase tracking-wider">Python</span>
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-label uppercase tracking-wider">Java</span>
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-label uppercase tracking-wider">PHP</span>
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-label uppercase tracking-wider">C</span>
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-label uppercase tracking-wider">C++</span>
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-label uppercase tracking-wider">C#</span>
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-label uppercase tracking-wider">Dart</span>
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-label uppercase tracking-wider">R</span>
+</div>
+<div class="mt-8 space-y-4">
+<div class="h-1 w-full bg-surface-container-highest">
+<div class="h-full bg-gradient-to-r from-primary to-primary-container w-[95%]"></div>
+</div>
+</div>
+</div>
+<!-- Databases -->
+<div class="md:col-span-4 bg-surface-container-high p-8 flex flex-col justify-between hover:bg-surface-variant transition-colors duration-300">
+<div>
+<span class="material-symbols-outlined text-primary mb-6 text-3xl">database</span>
+<h2 class="text-2xl font-headline font-medium mb-4">Bases de Données</h2>
+<ul class="space-y-3 font-body text-on-surface-variant">
+<li class="flex items-center gap-2"><div class="w-1.5 h-1.5 bg-primary rounded-full"></div> PostgreSQL</li>
+<li class="flex items-center gap-2"><div class="w-1.5 h-1.5 bg-primary rounded-full"></div> MySQL</li>
+<li class="flex items-center gap-2"><div class="w-1.5 h-1.5 bg-primary rounded-full"></div> SQL Server</li>
+</ul>
+</div>
+<div class="mt-8 pt-8 border-t border-outline-variant/15">
+<p class="text-xs uppercase tracking-widest text-outline">Optimisation &amp; Architecture</p>
+</div>
+</div>
+<!-- Frameworks -->
+<div class="md:col-span-6 bg-surface-container-low p-8">
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-primary">layers</span>
+<h2 class="text-2xl font-headline font-medium">Frameworks &amp; Librairies</h2>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container p-4">
+<p class="text-primary font-headline text-lg">Web &amp; Mobile</p>
+<p class="text-sm text-on-surface-variant">Django, React Native, Flutter</p>
+</div>
+<div class="bg-surface-container p-4">
+<p class="text-primary font-headline text-lg">Data Science</p>
+<p class="text-sm text-on-surface-variant">NumPy, Pandas, Matplotlib</p>
+</div>
+</div>
+</div>
+<!-- Tools -->
+<div class="md:col-span-6 bg-surface-container p-8 border-l border-primary/20">
+<h2 class="text-2xl font-headline font-medium mb-8">Outils &amp; Environnements</h2>
+<div class="flex flex-wrap gap-2">
+<div class="bg-surface-variant/40 backdrop-blur-sm p-3 rounded flex items-center gap-3 w-full sm:w-auto">
+<span class="material-symbols-outlined text-sm">terminal</span>
+<span class="text-sm font-label uppercase">Kali Linux</span>
+</div>
+<div class="bg-surface-variant/40 backdrop-blur-sm p-3 rounded flex items-center gap-3 w-full sm:w-auto">
+<span class="material-symbols-outlined text-sm">dns</span>
+<span class="text-sm font-label uppercase">Windows Server 2019</span>
+</div>
+<div class="bg-surface-variant/40 backdrop-blur-sm p-3 rounded flex items-center gap-3 w-full sm:w-auto">
+<span class="material-symbols-outlined text-sm">account_tree</span>
+<span class="text-sm font-label uppercase">Git</span>
+</div>
+<div class="bg-surface-variant/40 backdrop-blur-sm p-3 rounded flex items-center gap-3 w-full sm:w-auto">
+<span class="material-symbols-outlined text-sm">monitoring</span>
+<span class="text-sm font-label uppercase">Power BI</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Certifications Section -->
+<section>
+<div class="flex items-end justify-between mb-12">
+<div>
+<p class="text-primary font-headline tracking-[0.2em] uppercase text-sm mb-4">Reconnaissance</p>
+<h2 class="text-4xl font-headline font-medium">Certifications</h2>
+</div>
+<div class="hidden md:block h-px bg-outline-variant/30 flex-grow mx-12 mb-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Cert 1 -->
+<div class="group">
+<div class="aspect-video bg-surface-container-lowest relative overflow-hidden mb-6">
+<img class="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-500 grayscale group-hover:grayscale-0" data-alt="Official digital certificate icon with Udemy branding in a minimalist dark workspace setting with blue accent lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbG8QbJxCA1mGIUyNkpq4VZT6VbD1Z5gPpilsfAkiNVFONFz0ZfT3rGT5C3kiP2OfK7Gec0o1i_GMPkQs3HMXx40TAYMIgsqx9_NoegMbeF41vMYunNRynYEbNhpHxZcGKZJNBHQX4LJ4kiyJXYjDtKxd9XYMGcJQW2tOCmJ48PJb7eo8cM1M3dotLbj_2gaIRmxTE9EyAzoKUq8PfaY4MRTu4w2lpisaeZ3OC63chv_bYotBdvFj4A-Ug81fxwTWwDtRpBonUnyA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim to-transparent"></div>
+</div>
+<h3 class="text-xl font-headline font-medium text-on-surface">Spécialisations Udemy</h3>
+<p class="text-on-surface-variant mt-2 font-body text-sm leading-relaxed">Formation continue sur les technologies émergentes et le développement backend avancé.</p>
+</div>
+<!-- Cert 2 -->
+<div class="group">
+<div class="aspect-video bg-surface-container-lowest relative overflow-hidden mb-6">
+<img class="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-500 grayscale group-hover:grayscale-0" data-alt="Huawei Seeds for the Future program logo stylized as a futuristic tech medal in a clean high-tech corporate background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBV22xDHcrni1z_I4OnhuuAO7AF0s8TIueJsyoN4w3ETMtblYwhwPrc61pVvwtmKwqdHjIm_je17EhkAencI4eqJbAWQQgscW8T8HAmMrdzOK2iMj8kNseoByAx8kfSKZSFWWplmVejoowjWBQU_WeR4AINJIgMBOzuzWecdFLLQ05XT6AMsTW9MfRF1stUAMxvQYPn4U9mp65pxx7SKydiSIppqGLLdfW_do_URYdjM0CFvZE4GOshmv_57R3h6lfkMGVsRQiJzi4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim to-transparent"></div>
+</div>
+<h3 class="text-xl font-headline font-medium text-on-surface">Huawei Seeds for the Future</h3>
+<p class="text-on-surface-variant mt-2 font-body text-sm leading-relaxed">Programme d'excellence technologique axé sur la 5G, l'IA et le Cloud Computing.</p>
+</div>
+<!-- Cert 3 -->
+<div class="group">
+<div class="aspect-video bg-surface-container-lowest relative overflow-hidden mb-6">
+<img class="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-500 grayscale group-hover:grayscale-0" data-alt="Cisco CCNA certification badge displayed on a digital screen with network nodes and abstract connections in dark blue tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAj-OwenWSSDGKPwwAjvLxgxgetxvmas04hic04tustpW-STz9CrgzblKl2h4PokGHU-dWi-T-9wClaB2eoNqBjR7jw08JN25HhftWaUnRf1oSRz0exN4iNw5ttIX50oE294z7uHfalHwXAay9YiN-n4OD6oPyWLdjqLMAelJ-Z2TdhiuUa0i5vrg4cs70popGIwgh3AuEfdoC2nekC3-0nWwEQrwTYyUHEBU7IbyiETwcZOWKhKdIS_IoFsrHR6dUMJroPcF5ExGY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim to-transparent"></div>
+</div>
+<h3 class="text-xl font-headline font-medium text-on-surface">Cisco CCNA</h3>
+<p class="text-on-surface-variant mt-2 font-body text-sm leading-relaxed">Maîtrise des réseaux informatiques : routage, commutation et sécurité des infrastructures.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 bg-[#0b1326] border-t border-[#434652]/15">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 max-w-7xl mx-auto">
+<div class="text-lg font-space-grotesk text-[#dae2fd] mb-6 md:mb-0">
+                NGOUALA Urbano Jefra Ducan
+            </div>
+<div class="flex flex-col items-center md:items-end gap-4">
+<div class="flex space-x-6">
+<a class="text-[#8d909d] hover:text-[#00daf3] transition-colors font-inter text-sm tracking-wide opacity-80 hover:opacity-100" href="#">LinkedIn</a>
+<a class="text-[#8d909d] hover:text-[#00daf3] transition-colors font-inter text-sm tracking-wide opacity-80 hover:opacity-100" href="#">GitHub</a>
+<a class="text-[#8d909d] hover:text-[#00daf3] transition-colors font-inter text-sm tracking-wide opacity-80 hover:opacity-100" href="#">Email</a>
+</div>
+<p class="text-[#8d909d] font-inter text-xs tracking-wide">
+                    © 2024 NGOUALA Urbano Jefra Ducan. Tous droits réservés.
+                </p>
+</div>
+</div>
+</footer>
+<script>
+  const mobileMenuButton = document.getElementById('menu-btn');
+const closeMenuButton = document.getElementById('close-menu-button');
+const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+
+function toggleMenu() {
+  const isOpen = !mobileMenuOverlay.classList.contains('hidden');
+
+  if (isOpen) {
+    mobileMenuOverlay.classList.add('translate-x-full');
+    setTimeout(() => mobileMenuOverlay.classList.add('hidden'), 300);
+    document.body.style.overflow = '';
+  } else {
+    mobileMenuOverlay.classList.remove('hidden');
+    setTimeout(() => mobileMenuOverlay.classList.remove('translate-x-full'), 10);
+    document.body.style.overflow = 'hidden';
+  }
+}
+
+mobileMenuButton.addEventListener('click', toggleMenu);
+closeMenuButton.addEventListener('click', toggleMenu);
+
+mobileMenuOverlay.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', toggleMenu);
+});
+</script>
+</body></html>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-fixed-dim": "#b1cad7",
+              "on-surface-variant": "#c3c6d4",
+              "tertiary": "#b6c4ff",
+              "tertiary-container": "#003ebe",
+              "surface": "#0b1326",
+              "surface-container-high": "#222a3d",
+              "tertiary-fixed-dim": "#b6c4ff",
+              "on-secondary-container": "#a0b9c5",
+              "on-background": "#dae2fd",
+              "error-container": "#93000a",
+              "on-surface": "#dae2fd",
+              "inverse-surface": "#dae2fd",
+              "error": "#ffb4ab",
+              "on-primary-fixed-variant": "#004f58",
+              "on-secondary-fixed": "#051e28",
+              "primary-container": "#00545e",
+              "on-error-container": "#ffdad6",
+              "surface-container-low": "#131b2e",
+              "inverse-primary": "#006875",
+              "secondary": "#b1cad7",
+              "surface-container-lowest": "#060e20",
+              "surface-variant": "#2d3449",
+              "surface-bright": "#31394d",
+              "background": "#0b1326",
+              "on-tertiary-container": "#a8b9ff",
+              "primary-fixed": "#9cf0ff",
+              "on-error": "#690005",
+              "on-secondary-fixed-variant": "#334a55",
+              "on-secondary": "#1c333e",
+              "inverse-on-surface": "#283044",
+              "on-tertiary": "#002780",
+              "primary-fixed-dim": "#00_daf3",
+              "on-tertiary-fixed": "#001550",
+              "primary": "#00daf3",
+              "outline": "#8d909d",
+              "secondary-fixed": "#cde6f4",
+              "surface-tint": "#00daf3",
+              "on-primary": "#00363d",
+              "on-primary-fixed": "#001f24",
+              "outline-variant": "#434652",
+              "surface-container-highest": "#2d3449",
+              "secondary-container": "#334a55",
+              "on-primary-container": "#00cfe7",
+              "tertiary-fixed": "#dce1ff",
+              "on-tertiary-fixed-variant": "#003ab3",
+              "surface-container": "#171f33",
+              "surface-dim": "#0b1326"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; }
+        .glass-card {
+            background: rgba(45, 52, 73, 0.6);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary/30">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#0b1326]/80 backdrop-blur-md">
+<div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+
+<!-- Logo -->
+<span class="text-xl font-bold tracking-tighter text-[#dae2fd]">NGOUALA U.J.D.</span>
+
+<!-- Menu Desktop -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-primary border-b-2 border-primary pb-1" href="index.html">Accueil</a>
+<a class="text-[#dae2fd] hover:text-primary" href="Apropos.html">À propos</a>
+<a class="text-[#dae2fd] hover:text-primary" href="competences.html">Compétences</a>
+<a class="text-[#dae2fd] hover:text-primary" href="projet_contact.html">Projets</a>
+</div>
+
+<!-- CV -->
+<a href="CV/cv.pdf" download class="hidden md:inline-block bg-primary text-on-primary px-6 py-2 rounded-md font-medium hover:shadow-[0_0_15px_rgba(0,218,243,0.4)] transition-all">
+CV
+</a>
+
+<!-- Hamburger -->
+<button id="menu-btn" class="md:hidden relative w-8 h-8 flex flex-col justify-center items-center">
+<span class="line block w-6 h-0.5 bg-white mb-1 transition-all"></span>
+<span class="line block w-6 h-0.5 bg-white mb-1 transition-all"></span>
+<span class="line block w-6 h-0.5 bg-white transition-all"></span>
+</button>
+
+</div>
+</nav>
+<div class="fixed inset-0 z-[60] bg-surface/95 backdrop-blur-xl hidden md:hidden flex-col p-8 transition-all duration-300 transform translate-x-full" id="mobile-menu-overlay">
+<div class="flex justify-end mb-8">
+<button class="text-on-surface hover:text-primary transition-colors" id="close-menu-button">
+<span class="material-symbols-outlined text-3xl">close</span>
+</button>
+</div>
+<div class="flex flex-col gap-6 items-center text-center">
+<a class="font-headline text-2xl font-medium text-primary" href="index.html">Accueil</a>
+<a class="font-headline text-2xl font-medium text-on-surface hover:text-primary transition-colors" href="Apropos.html">À propos</a>
+<a class="font-headline text-2xl font-medium text-on-surface hover:text-primary transition-colors" href="competences.html">Compétences</a>
+<a class="font-headline text-2xl font-medium text-on-surface hover:text-primary transition-colors" href="projet_contact.html">Projets</a>
+
+<a href="CV/cv.pdf" download 
+class="bg-primary text-on-primary px-6 py-3 rounded-md font-medium hover:shadow-[0_0_15px_rgba(0,218,243,0.4)] transition-all w-full text-center">
+Télécharger CV
+</a>
+</div>
+</div>
+
+<main>
+<!-- Hero Section -->
+<section class="min-h-screen flex items-center justify-center pt-20 px-8 relative overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute top-1/4 -left-20 w-96 h-96 bg-primary/10 rounded-full blur-[120px]"></div>
+<div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-tertiary/10 rounded-full blur-[120px]"></div>
+</div>
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+<div class="lg:col-span-7">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container text-xs font-medium tracking-wider mb-6">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                        DISPONIBLE POUR DE NOUVEAUX PROJETS
+                    </div>
+<h1 class="text-5xl md:text-7xl font-bold tracking-tighter text-on-surface mb-6 leading-tight">
+                        NGOUALA <span class="text-primary">Urbano Jefra Ducan</span>
+</h1>
+<p class="text-xl md:text-2xl text-on-surface-variant max-w-2xl mb-10 leading-relaxed font-light">
+                        Architecte de solutions numériques, expert en <span class="text-on-surface font-medium">développement logiciel</span>, <span class="text-on-surface font-medium">IA</span> et <span class="text-on-surface font-medium">analyse de données</span>. Je transforme la complexité technique en expériences fluides.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<a href="projet_contact.html" class="inline-block">
+    <button class="bg-primary text-on-primary px-8 py-4 rounded-md font-bold text-lg flex items-center gap-3 hover:scale-[1.02] transition-transform active:scale-95 group">
+        Voir mes projets
+        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+    </button>
+</a>
+
+<a href="projet_contact.html#contact" class="inline-block">
+    <button class="px-8 py-4 rounded-md font-bold text-lg border border-outline-variant/30 hover:bg-surface-container transition-colors text-on-surface">
+        Me contacter
+    </button>
+</a>
+</div>
+<div class="mt-16 grid grid-cols-3 gap-8">
+<div>
+<div class="text-3xl font-bold text-primary font-headline">3+</div>
+<div class="text-sm text-outline uppercase tracking-widest mt-1">Années d'Expérience</div>
+</div>
+<div>
+<div class="text-3xl font-bold text-primary font-headline">10+</div>
+<div class="text-sm text-outline uppercase tracking-widest mt-1">Projets Réalisés</div>
+</div>
+<div>
+<div class="text-3xl font-bold text-primary font-headline">12</div>
+<div class="text-sm text-outline uppercase tracking-widest mt-1">Technologies Maîtrisées</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="relative w-full aspect-square rounded-2xl overflow-hidden glass-card border border-outline-variant/10 p-4">
+<img 
+    src="Images/jef.jpg" 
+    alt="Technologie et IA" 
+    class="w-full h-full object-cover rounded-xl opacity-80 mix-blend-luminosity hover:mix-blend-normal transition-all duration-700"
+/>
+<div class="absolute bottom-8 left-8 right-8 p-6 glass-card rounded-xl border border-white/5">
+<div class="flex items-center gap-4 mb-3">
+<div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="code">code</span>
+</div>
+<div class="text-sm font-medium">Analyseur de Données Temps Réel</div>
+</div>
+<div class="w-full h-1 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="w-3/4 h-full bg-primary"></div>
+</div>
+<div class="flex justify-between mt-2 text-[10px] text-outline uppercase">
+<span>Optimization</span>
+<span>75% Complete</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Expertise Grid (Bento) -->
+<section class="py-24 px-8 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="mb-16">
+<h2 class="text-4xl font-bold tracking-tight mb-4">Expertise Technique</h2>
+<p class="text-on-surface-variant max-w-xl">Une approche multidisciplinaire pour répondre aux défis numériques les plus exigeants.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="md:col-span-2 glass-card p-10 rounded-xl border border-outline-variant/10 hover:border-primary/30 transition-colors">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="terminal">terminal</span>
+<h3 class="text-2xl font-bold mb-4">Développement Logiciel</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">Conception d'architectures robustes et scalables en utilisant les frameworks les plus performants. Spécialisation en solutions cloud-native et micro-services.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-full bg-surface-container text-primary text-xs font-medium">PYTHON</span>
+<span class="px-3 py-1 rounded-full bg-surface-container text-primary text-xs font-medium">JAVA</span>
+<span class="px-3 py-1 rounded-full bg-surface-container text-primary text-xs font-medium">TYPESCRIPT</span>
+<span class="px-3 py-1 rounded-full bg-surface-container text-primary text-xs font-medium">DOCKER</span>
+</div>
+</div>
+<div class="glass-card p-10 rounded-xl border border-outline-variant/10 hover:border-primary/30 transition-colors bg-gradient-to-br from-surface-variant/40 to-transparent">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="psychology">psychology</span>
+<h3 class="text-2xl font-bold mb-4">IA &amp; ML</h3>
+<p class="text-on-surface-variant leading-relaxed">Intégration de modèles prédictifs et de traitement automatique du langage pour automatiser les décisions métiers.</p>
+</div>
+<div class="glass-card p-10 rounded-xl border border-outline-variant/10 hover:border-primary/30 transition-colors">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="analytics">analytics</span>
+<h3 class="text-2xl font-bold mb-4">Data Analysis</h3>
+<p class="text-on-surface-variant leading-relaxed">Transformation de données brutes en insights actionnables via des pipelines ETL et visualisations avancées.</p>
+</div>
+<div class="md:col-span-2 glass-card p-10 rounded-xl border border-outline-variant/10 hover:border-primary/30 transition-colors flex flex-col md:flex-row gap-8 items-center">
+<div class="flex-1">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="settings_ethernet">settings_ethernet</span>
+<h3 class="text-2xl font-bold mb-4">Administration Systèmes</h3>
+<p class="text-on-surface-variant leading-relaxed">Gestion d'infrastructures critiques, déploiement continu (CI/CD) et sécurisation des environnements de production.</p>
+</div>
+<div class="w-full md:w-48 aspect-video md:aspect-square rounded-lg overflow-hidden grayscale hover:grayscale-0 transition-all duration-500">
+<img alt="Serveurs" class="w-full h-full object-cover" data-alt="neatly organized server rack with glowing blue led lights in a modern data center representing systems administration and cloud infrastructure" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAw2LnpcKDEAQ4StLYwNmV5I2MYf8r6i7bQVH8qUDYYZRWYaUUINI2Zi1lMnlIRM3YHO6AcbY4-bm0fEBInM3P5PbCknOq_1F7cWnnliUkgiXaYSphr1ESu0UrMZWgxdvzSfcRZuMnF7wCswduiC5dVFP_ErXhiEpIvrGj9kMJXciELc52_0So1WxuLBgY9Q2Djqw2keUOqHaPV-TZ1_uHth87zpx6vBP5ct-4QuHN72EsKG6t-AeTaZj-2orAIfugtnAfkIs75l7I"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 px-8 relative overflow-hidden">
+<div class="max-w-4xl mx-auto text-center relative z-10">
+<h2 class="text-4xl md:text-5xl font-bold mb-8">Prêt à donner vie à vos idées ?</h2>
+<p class="text-xl text-on-surface-variant mb-12">Passionné par les nouvelles technologies, j'aime résoudre des problèmes complexes et concevoir des solutions innovantes en exploitant les outils modernes du numérique.</p>
+<div class="inline-flex flex-col items-center">
+<a class="text-primary text-2xl font-headline font-bold border-b-2 border-primary/30 hover:border-primary transition-all pb-1 mb-4" href="mailto:contact@urbano-jefra.com">
+                        urbanojefra688@gmail.com
+                    </a>
+<p class="text-outline text-sm uppercase tracking-widest">Disponible pour consultation</p>
+<!-- 🔥 BOUTON WHATSAPP -->
+<a href="https://wa.me/242064142393?text=Bonjour%2C%20je%20vous%20contacte%20suite%20%C3%A0%20votre%20portfolio.%20Je%20souhaite%20discuter%20d%E2%80%99une%20opportunit%C3%A9%20de%20collaboration." 
+   target="_blank"
+   class="flex items-center justify-center gap-3 mt-6 bg-green-500 text-white font-bold py-4 px-6 rounded-lg hover:bg-green-600 transition-all">
+    
+    <span class="material-symbols-outlined">chat</span>
+    Discuter sur WhatsApp
+</a>
+
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0b1326] w-full py-12 border-t border-[#434652]/15">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 max-w-7xl mx-auto gap-8">
+<div class="text-lg font-space-grotesk text-[#dae2fd]">NGOUALA U.J.D.</div>
+<div class="font-inter text-sm tracking-wide text-[#8d909d]">
+                © 2024 NGOUALA Urbano Jefra Ducan. Tous droits réservés.
+            </div>
+<div class="flex gap-6">
+<a class="text-[#8d909d] hover:text-[#00_daf3] transition-colors opacity-80 hover:opacity-100 font-inter text-sm tracking-wide" href="#">LinkedIn</a>
+<a class="text-[#8d909d] hover:text-[#00_daf3] transition-colors opacity-80 hover:opacity-100 font-inter text-sm tracking-wide" href="#">GitHub</a>
+<a class="text-[#8d909d] hover:text-[#00_daf3] transition-colors opacity-80 hover:opacity-100 font-inter text-sm tracking-wide" href="#">Email</a>
+</div>
+</div>
+</footer>
+
+<script>
+  const mobileMenuButton = document.getElementById('menu-btn');
+const closeMenuButton = document.getElementById('close-menu-button');
+const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+
+function toggleMenu() {
+  const isOpen = !mobileMenuOverlay.classList.contains('hidden');
+
+  if (isOpen) {
+    mobileMenuOverlay.classList.add('translate-x-full');
+    setTimeout(() => mobileMenuOverlay.classList.add('hidden'), 300);
+    document.body.style.overflow = '';
+  } else {
+    mobileMenuOverlay.classList.remove('hidden');
+    setTimeout(() => mobileMenuOverlay.classList.remove('translate-x-full'), 10);
+    document.body.style.overflow = 'hidden';
+  }
+}
+
+mobileMenuButton.addEventListener('click', toggleMenu);
+closeMenuButton.addEventListener('click', toggleMenu);
+
+mobileMenuOverlay.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', toggleMenu);
+});
+</script>
+</body></html>
