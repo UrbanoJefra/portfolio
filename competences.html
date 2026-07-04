@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html class="dark" lang="fr"><head>
+<html lang="fr"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
@@ -14,52 +14,52 @@
           extend: {
             colors: {
               "secondary-fixed-dim": "#b1cad7",
-              "on-surface-variant": "#c3c6d4",
-              "tertiary": "#b6c4ff",
-              "tertiary-container": "#003ebe",
-              "surface": "#0b1326",
-              "surface-container-high": "#222a3d",
+              "on-surface-variant": "#42474e",
+              "tertiary": "#3a4a8f",
+              "tertiary-container": "#dde1ff",
+              "surface": "#ffffff",
+              "surface-container-high": "#e6ebec",
               "tertiary-fixed-dim": "#b6c4ff",
-              "on-secondary-container": "#a0b9c5",
-              "on-background": "#dae2fd",
-              "error-container": "#93000a",
-              "on-surface": "#dae2fd",
-              "inverse-surface": "#dae2fd",
-              "error": "#ffb4ab",
+              "on-secondary-container": "#1c3a40",
+              "on-background": "#14181a",
+              "error-container": "#ffdad6",
+              "on-surface": "#14181a",
+              "inverse-surface": "#2b3132",
+              "error": "#ba1a1a",
               "on-primary-fixed-variant": "#004f58",
               "on-secondary-fixed": "#051e28",
-              "primary-container": "#00545e",
-              "on-error-container": "#ffdad6",
-              "surface-container-low": "#131b2e",
-              "inverse-primary": "#006875",
-              "secondary": "#b1cad7",
-              "surface-container-lowest": "#060e20",
-              "surface-variant": "#2d3449",
-              "surface-bright": "#31394d",
-              "background": "#0b1326",
-              "on-tertiary-container": "#a8b9ff",
+              "primary-container": "#cdf4fb",
+              "on-error-container": "#410002",
+              "surface-container-low": "#f6f8f9",
+              "inverse-primary": "#4dd8f0",
+              "secondary": "#4a6268",
+              "surface-container-lowest": "#ffffff",
+              "surface-variant": "#dbe4e6",
+              "surface-bright": "#ffffff",
+              "background": "#ffffff",
+              "on-tertiary-container": "#001a41",
               "primary-fixed": "#9cf0ff",
-              "on-error": "#690005",
+              "on-error": "#ffffff",
               "on-secondary-fixed-variant": "#334a55",
-              "on-secondary": "#1c333e",
-              "inverse-on-surface": "#283044",
-              "on-tertiary": "#002780",
-              "primary-fixed-dim": "#00_daf3",
+              "on-secondary": "#ffffff",
+              "inverse-on-surface": "#eef1f2",
+              "on-tertiary": "#ffffff",
+              "primary-fixed-dim": "#006874",
               "on-tertiary-fixed": "#001550",
-              "primary": "#00daf3",
-              "outline": "#8d909d",
+              "primary": "#00707f",
+              "outline": "#75797f",
               "secondary-fixed": "#cde6f4",
-              "surface-tint": "#00daf3",
-              "on-primary": "#00363d",
+              "surface-tint": "#00707f",
+              "on-primary": "#ffffff",
               "on-primary-fixed": "#001f24",
-              "outline-variant": "#434652",
-              "surface-container-highest": "#2d3449",
-              "secondary-container": "#334a55",
-              "on-primary-container": "#00cfe7",
+              "outline-variant": "#c8cdd2",
+              "surface-container-highest": "#dde3e4",
+              "secondary-container": "#d9eef2",
+              "on-primary-container": "#003b46",
               "tertiary-fixed": "#dce1ff",
               "on-tertiary-fixed-variant": "#003ab3",
-              "surface-container": "#171f33",
-              "surface-dim": "#0b1326"
+              "surface-container": "#eef2f3",
+              "surface-dim": "#dcdfe1"
             },
             fontFamily: {
               "headline": ["Space Grotesk"],
@@ -78,21 +78,23 @@
         body { font-family: 'Inter', sans-serif; }
         h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; }
         .glass-card {
-            background: rgba(45, 52, 73, 0.6);
+            background: rgba(255, 255, 255, 0.6);
+            box-shadow: 0 1px 2px rgba(16, 24, 28, 0.06), 0 8px 24px rgba(16, 24, 28, 0.08);
             backdrop-filter: blur(12px);
         }
     </style>
+<link rel="stylesheet" href="css/animations.css"/>
 </head>
 <body class="bg-surface text-on-surface selection:bg-primary/30">
 <!-- TopNavBar -->
-<nav class="fixed top-0 w-full z-50 bg-[#0b1326]/80 backdrop-blur-md transition-colors duration-300">
+<nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md transition-colors duration-300">
 <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
-<span class="text-xl font-bold tracking-tighter text-[#dae2fd]">NGOUALA U.J.D.</span>
+<span class="text-xl font-bold tracking-tighter text-[#14181a]">NGOUALA U.J.D.</span>
 <div class="hidden md:flex items-center space-x-8 font-headline font-medium tracking-tight">
-<a class="text-[#dae2fd] hover:text-[#00daf3] transition-colors" href="index.html">Accueil</a>
-<a class="text-[#dae2fd] hover:text-[#00daf3] transition-colors" href="Apropos.html">À propos</a>
-<a class="text-[#00daf3] border-b-2 border-[#00daf3] pb-1" href="competences.html">Compétences</a>
-<a class="text-[#dae2fd] hover:text-[#00daf3] transition-colors" href="projet_contact.html">Projets</a>
+<a class="text-[#14181a] hover:text-[#00707f] transition-colors" href="index.html">Accueil</a>
+<a class="text-[#14181a] hover:text-[#00707f] transition-colors" href="Apropos.html">À propos</a>
+<a class="text-[#00707f] border-b-2 border-[#00707f] pb-1" href="competences.html">Compétences</a>
+<a class="text-[#14181a] hover:text-[#00707f] transition-colors" href="projet_contact.html">Projets</a>
 
 </div>
 <!-- CV -->
@@ -101,9 +103,9 @@ CV
 </a>
 <!-- Hamburger -->
 <button id="menu-btn" class="md:hidden relative w-8 h-8 flex flex-col justify-center items-center">
-<span class="line block w-6 h-0.5 bg-white mb-1 transition-all"></span>
-<span class="line block w-6 h-0.5 bg-white mb-1 transition-all"></span>
-<span class="line block w-6 h-0.5 bg-white transition-all"></span>
+<span class="line block w-6 h-0.5 bg-[#14181a] mb-1 transition-all"></span>
+<span class="line block w-6 h-0.5 bg-[#14181a] mb-1 transition-all"></span>
+<span class="line block w-6 h-0.5 bg-[#14181a] transition-all"></span>
 </button>
 </div>
 </nav>
@@ -128,15 +130,27 @@ Télécharger CV
 <main class="pt-32 pb-20 px-8 max-w-7xl mx-auto">
 <!-- Hero Section -->
 <header class="mb-20">
-<p class="text-primary font-headline tracking-[0.2em] uppercase text-sm mb-4">Expertise Technique</p>
-<h1 class="text-5xl md:text-7xl font-headline font-medium text-on-surface max-w-4xl leading-tight">
+<p class="hero-in text-primary font-headline tracking-[0.2em] uppercase text-sm mb-4" style="--d:0ms">Expertise Technique</p>
+<h1 class="hero-in text-5xl md:text-7xl font-headline font-medium text-on-surface max-w-4xl leading-tight" style="--d:100ms">
                 L'architecture des données <br/><span class="text-outline">au service de l'innovation.</span>
 </h1>
 </header>
+<!-- Compétences Expertes -->
+<section class="mb-20">
+<p class="reveal text-primary font-headline tracking-[0.2em] uppercase text-sm mb-6">Compétences Expertes</p>
+<div class="flex flex-wrap gap-3">
+<span class="reveal-scale px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-medium" style="--d:0ms">Développement web, mobile et desktop</span>
+<span class="reveal-scale px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-medium" style="--d:60ms">Ingénierie des données (Data Engineering)</span>
+<span class="reveal-scale px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-medium" style="--d:120ms">Analyse de données &amp; Business Intelligence</span>
+<span class="reveal-scale px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-medium" style="--d:180ms">Suivi &amp; Évaluation (cadre MEAL)</span>
+<span class="reveal-scale px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-medium" style="--d:240ms">Administration réseaux et systèmes</span>
+<span class="reveal-scale px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-medium" style="--d:300ms">Gestion de bases de données</span>
+</div>
+</section>
 <!-- Bento Grid Skills -->
 <div class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-32">
 <!-- Langages -->
-<div class="md:col-span-8 bg-surface-container-low p-8 relative overflow-hidden group">
+<div class="reveal lift md:col-span-8 bg-surface-container-low p-8 relative overflow-hidden group" style="--d:0ms">
 <div class="flex items-center justify-between mb-8">
 <h2 class="text-2xl font-headline font-medium">Langages de Programmation</h2>
 <span class="material-symbols-outlined text-primary">code</span>
@@ -150,20 +164,21 @@ Télécharger CV
 <span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-label uppercase tracking-wider">C#</span>
 <span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-label uppercase tracking-wider">Dart</span>
 <span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-label uppercase tracking-wider">R</span>
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-label uppercase tracking-wider">SQL</span>
 </div>
 <div class="mt-8 space-y-4">
 <div class="h-1 w-full bg-surface-container-highest">
-<div class="h-full bg-gradient-to-r from-primary to-primary-container w-[95%]"></div>
+<div class="bar-fill h-full bg-gradient-to-r from-primary to-primary-container" data-bar-target="95%"></div>
 </div>
 </div>
 </div>
 <!-- Databases -->
-<div class="md:col-span-4 bg-surface-container-high p-8 flex flex-col justify-between hover:bg-surface-variant transition-colors duration-300">
+<div class="reveal lift md:col-span-4 bg-surface-container-high p-8 flex flex-col justify-between hover:bg-surface-variant transition-colors duration-300" style="--d:100ms">
 <div>
 <span class="material-symbols-outlined text-primary mb-6 text-3xl">database</span>
 <h2 class="text-2xl font-headline font-medium mb-4">Bases de Données</h2>
 <ul class="space-y-3 font-body text-on-surface-variant">
-<li class="flex items-center gap-2"><div class="w-1.5 h-1.5 bg-primary rounded-full"></div> PostgreSQL</li>
+<li class="flex items-center gap-2"><div class="w-1.5 h-1.5 bg-primary rounded-full"></div> PostgreSQL (PostGIS)</li>
 <li class="flex items-center gap-2"><div class="w-1.5 h-1.5 bg-primary rounded-full"></div> MySQL</li>
 <li class="flex items-center gap-2"><div class="w-1.5 h-1.5 bg-primary rounded-full"></div> SQL Server</li>
 </ul>
@@ -173,7 +188,7 @@ Télécharger CV
 </div>
 </div>
 <!-- Frameworks -->
-<div class="md:col-span-6 bg-surface-container-low p-8">
+<div class="reveal lift md:col-span-6 bg-surface-container-low p-8" style="--d:0ms">
 <div class="flex items-center gap-4 mb-8">
 <span class="material-symbols-outlined text-primary">layers</span>
 <h2 class="text-2xl font-headline font-medium">Frameworks &amp; Librairies</h2>
@@ -185,12 +200,25 @@ Télécharger CV
 </div>
 <div class="bg-surface-container p-4">
 <p class="text-primary font-headline text-lg">Data Science</p>
-<p class="text-sm text-on-surface-variant">NumPy, Pandas, Matplotlib</p>
+<p class="text-sm text-on-surface-variant">NumPy, Pandas, Matplotlib, Scikit-learn</p>
 </div>
+</div>
+</div>
+<!-- Data Engineering & BI -->
+<div class="reveal lift md:col-span-6 bg-surface-container-high p-8" style="--d:100ms">
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-primary">monitoring</span>
+<h2 class="text-2xl font-headline font-medium">Ingénierie des Données &amp; BI</h2>
+</div>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-label uppercase tracking-wider">Power BI</span>
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-label uppercase tracking-wider">Excel avancé</span>
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-label uppercase tracking-wider">ETL</span>
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-label uppercase tracking-wider">KoboToolbox</span>
 </div>
 </div>
 <!-- Tools -->
-<div class="md:col-span-6 bg-surface-container p-8 border-l border-primary/20">
+<div class="reveal lift md:col-span-12 bg-surface-container p-8 border-l border-primary/20" style="--d:200ms">
 <h2 class="text-2xl font-headline font-medium mb-8">Outils &amp; Environnements</h2>
 <div class="flex flex-wrap gap-2">
 <div class="bg-surface-variant/40 backdrop-blur-sm p-3 rounded flex items-center gap-3 w-full sm:w-auto">
@@ -205,10 +233,6 @@ Télécharger CV
 <span class="material-symbols-outlined text-sm">account_tree</span>
 <span class="text-sm font-label uppercase">Git</span>
 </div>
-<div class="bg-surface-variant/40 backdrop-blur-sm p-3 rounded flex items-center gap-3 w-full sm:w-auto">
-<span class="material-symbols-outlined text-sm">monitoring</span>
-<span class="text-sm font-label uppercase">Power BI</span>
-</div>
 </div>
 </div>
 </div>
@@ -221,50 +245,91 @@ Télécharger CV
 </div>
 <div class="hidden md:block h-px bg-outline-variant/30 flex-grow mx-12 mb-4"></div>
 </div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-<!-- Cert 1 -->
-<div class="group">
-<div class="aspect-video bg-surface-container-lowest relative overflow-hidden mb-6">
-<img class="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-500 grayscale group-hover:grayscale-0" data-alt="Official digital certificate icon with Udemy branding in a minimalist dark workspace setting with blue accent lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbG8QbJxCA1mGIUyNkpq4VZT6VbD1Z5gPpilsfAkiNVFONFz0ZfT3rGT5C3kiP2OfK7Gec0o1i_GMPkQs3HMXx40TAYMIgsqx9_NoegMbeF41vMYunNRynYEbNhpHxZcGKZJNBHQX4LJ4kiyJXYjDtKxd9XYMGcJQW2tOCmJ48PJb7eo8cM1M3dotLbj_2gaIRmxTE9EyAzoKUq8PfaY4MRTu4w2lpisaeZ3OC63chv_bYotBdvFj4A-Ug81fxwTWwDtRpBonUnyA"/>
-<div class="absolute inset-0 bg-gradient-to-t from-surface-dim to-transparent"></div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Featured Cert: Suivi-Évaluation -->
+<div class="reveal lift md:col-span-2 p-8 bg-primary-container/40 rounded-xl border border-primary/20 flex flex-col md:flex-row gap-6 md:items-center justify-between" style="--d:0ms">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-4xl">workspace_premium</span>
+<div>
+<h3 class="text-xl font-headline font-medium text-on-surface">Assistant Suivi Évaluation</h3>
+<p class="text-sm text-outline uppercase tracking-widest mt-1">ABED Academy · Juin 2026</p>
+<p class="text-on-surface-variant mt-3 font-body text-sm leading-relaxed max-w-2xl">Parcours métier complet : cadre MEAL, collecte de données terrain, analyse et visualisation, reporting, évaluation et apprentissage, recherche pour le suivi-évaluation.</p>
 </div>
-<h3 class="text-xl font-headline font-medium text-on-surface">Spécialisations Udemy</h3>
-<p class="text-on-surface-variant mt-2 font-body text-sm leading-relaxed">Formation continue sur les technologies émergentes et le développement backend avancé.</p>
 </div>
-<!-- Cert 2 -->
-<div class="group">
-<div class="aspect-video bg-surface-container-lowest relative overflow-hidden mb-6">
-<img class="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-500 grayscale group-hover:grayscale-0" data-alt="Huawei Seeds for the Future program logo stylized as a futuristic tech medal in a clean high-tech corporate background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBV22xDHcrni1z_I4OnhuuAO7AF0s8TIueJsyoN4w3ETMtblYwhwPrc61pVvwtmKwqdHjIm_je17EhkAencI4eqJbAWQQgscW8T8HAmMrdzOK2iMj8kNseoByAx8kfSKZSFWWplmVejoowjWBQU_WeR4AINJIgMBOzuzWecdFLLQ05XT6AMsTW9MfRF1stUAMxvQYPn4U9mp65pxx7SKydiSIppqGLLdfW_do_URYdjM0CFvZE4GOshmv_57R3h6lfkMGVsRQiJzi4"/>
-<div class="absolute inset-0 bg-gradient-to-t from-surface-dim to-transparent"></div>
+<span class="shrink-0 text-primary font-headline font-bold text-2xl bg-surface px-5 py-2 rounded-full self-start md:self-center">100%</span>
 </div>
-<h3 class="text-xl font-headline font-medium text-on-surface">Huawei Seeds for the Future</h3>
-<p class="text-on-surface-variant mt-2 font-body text-sm leading-relaxed">Programme d'excellence technologique axé sur la 5G, l'IA et le Cloud Computing.</p>
+<!-- Cert -->
+<div class="reveal lift p-6 bg-surface-container-low rounded-xl flex items-start gap-4" style="--d:60ms">
+<span class="material-symbols-outlined text-primary text-2xl mt-1">phone_iphone</span>
+<div>
+<h3 class="font-headline font-medium text-on-surface">Développement d'applications mobiles avec Flutter</h3>
+<p class="text-xs text-outline uppercase tracking-widest mt-1">Organisation internationale de la Francophonie · Janvier 2026</p>
 </div>
-<!-- Cert 3 -->
-<div class="group">
-<div class="aspect-video bg-surface-container-lowest relative overflow-hidden mb-6">
-<img class="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-500 grayscale group-hover:grayscale-0" data-alt="Cisco CCNA certification badge displayed on a digital screen with network nodes and abstract connections in dark blue tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAj-OwenWSSDGKPwwAjvLxgxgetxvmas04hic04tustpW-STz9CrgzblKl2h4PokGHU-dWi-T-9wClaB2eoNqBjR7jw08JN25HhftWaUnRf1oSRz0exN4iNw5ttIX50oE294z7uHfalHwXAay9YiN-n4OD6oPyWLdjqLMAelJ-Z2TdhiuUa0i5vrg4cs70popGIwgh3AuEfdoC2nekC3-0nWwEQrwTYyUHEBU7IbyiETwcZOWKhKdIS_IoFsrHR6dUMJroPcF5ExGY"/>
-<div class="absolute inset-0 bg-gradient-to-t from-surface-dim to-transparent"></div>
 </div>
-<h3 class="text-xl font-headline font-medium text-on-surface">Cisco CCNA</h3>
-<p class="text-on-surface-variant mt-2 font-body text-sm leading-relaxed">Maîtrise des réseaux informatiques : routage, commutation et sécurité des infrastructures.</p>
+<!-- Cert -->
+<div class="reveal lift p-6 bg-surface-container-low rounded-xl flex items-start gap-4" style="--d:120ms">
+<span class="material-symbols-outlined text-primary text-2xl mt-1">bar_chart</span>
+<div>
+<h3 class="font-headline font-medium text-on-surface">Analyse de données : Power BI, Excel avancé, Python</h3>
+<p class="text-xs text-outline uppercase tracking-widest mt-1">Udemy · Septembre 2025</p>
+</div>
+</div>
+<!-- Cert -->
+<div class="reveal lift p-6 bg-surface-container-low rounded-xl flex items-start gap-4" style="--d:180ms">
+<span class="material-symbols-outlined text-primary text-2xl mt-1">model_training</span>
+<div>
+<h3 class="font-headline font-medium text-on-surface">Machine Learning avec Python</h3>
+<p class="text-xs text-outline uppercase tracking-widest mt-1">Udemy · Novembre 2024</p>
+</div>
+</div>
+<!-- Cert -->
+<div class="reveal lift p-6 bg-surface-container-low rounded-xl flex items-start gap-4" style="--d:240ms">
+<span class="material-symbols-outlined text-primary text-2xl mt-1">code</span>
+<div>
+<h3 class="font-headline font-medium text-on-surface">MasterClass Python : Algorithms &amp; Data Processing</h3>
+<p class="text-xs text-outline uppercase tracking-widest mt-1">Udemy · Septembre 2024</p>
+</div>
+</div>
+<!-- Cert -->
+<div class="reveal lift p-6 bg-surface-container-low rounded-xl flex items-start gap-4" style="--d:300ms">
+<span class="material-symbols-outlined text-primary text-2xl mt-1">cloud</span>
+<div>
+<h3 class="font-headline font-medium text-on-surface">Seeds for the Future (Cloud, 5G, IA, Data Science)</h3>
+<p class="text-xs text-outline uppercase tracking-widest mt-1">Huawei – Maroc · Juillet 2024</p>
+</div>
+</div>
+<!-- Cert -->
+<div class="reveal lift p-6 bg-surface-container-low rounded-xl flex items-start gap-4" style="--d:360ms">
+<span class="material-symbols-outlined text-primary text-2xl mt-1">lan</span>
+<div>
+<h3 class="font-headline font-medium text-on-surface">CCNA 1 &amp; CCNA 2</h3>
+<p class="text-xs text-outline uppercase tracking-widest mt-1">Cisco Networking Academy · 2022 – 2023</p>
+</div>
+</div>
+<!-- Cert -->
+<div class="reveal lift p-6 bg-surface-container-low rounded-xl flex items-start gap-4" style="--d:420ms">
+<span class="material-symbols-outlined text-primary text-2xl mt-1">groups</span>
+<div>
+<h3 class="font-headline font-medium text-on-surface">Community Management Certificate</h3>
+<p class="text-xs text-outline uppercase tracking-widest mt-1">Nuxell Technologie (Yekolab) · Mars 2020</p>
+</div>
 </div>
 </div>
 </section>
 </main>
 <!-- Footer -->
-<footer class="w-full py-12 bg-[#0b1326] border-t border-[#434652]/15">
+<footer class="w-full py-12 bg-white border-t border-[#e1e4e6]">
 <div class="flex flex-col md:flex-row justify-between items-center px-8 max-w-7xl mx-auto">
-<div class="text-lg font-space-grotesk text-[#dae2fd] mb-6 md:mb-0">
+<div class="text-lg font-space-grotesk text-[#14181a] mb-6 md:mb-0">
                 NGOUALA Urbano Jefra Ducan
             </div>
 <div class="flex flex-col items-center md:items-end gap-4">
 <div class="flex space-x-6">
-<a class="text-[#8d909d] hover:text-[#00daf3] transition-colors font-inter text-sm tracking-wide opacity-80 hover:opacity-100" href="#">LinkedIn</a>
-<a class="text-[#8d909d] hover:text-[#00daf3] transition-colors font-inter text-sm tracking-wide opacity-80 hover:opacity-100" href="#">GitHub</a>
-<a class="text-[#8d909d] hover:text-[#00daf3] transition-colors font-inter text-sm tracking-wide opacity-80 hover:opacity-100" href="#">Email</a>
+<a class="text-[#5f6368] hover:text-[#00707f] transition-colors font-inter text-sm tracking-wide opacity-80 hover:opacity-100" href="#">LinkedIn</a>
+<a class="text-[#5f6368] hover:text-[#00707f] transition-colors font-inter text-sm tracking-wide opacity-80 hover:opacity-100" href="#">GitHub</a>
+<a class="text-[#5f6368] hover:text-[#00707f] transition-colors font-inter text-sm tracking-wide opacity-80 hover:opacity-100" href="#">Email</a>
 </div>
-<p class="text-[#8d909d] font-inter text-xs tracking-wide">
+<p class="text-[#5f6368] font-inter text-xs tracking-wide">
                     © 2024 NGOUALA Urbano Jefra Ducan. Tous droits réservés.
                 </p>
 </div>
@@ -296,4 +361,5 @@ mobileMenuOverlay.querySelectorAll('a').forEach(link => {
   link.addEventListener('click', toggleMenu);
 });
 </script>
+<script src="js/animations.js" defer></script>
 </body></html>
